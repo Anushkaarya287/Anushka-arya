@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Anushka Arya 👩‍💻  <br>I'm a Computer Science student with a strong interest in **Artificial Intelligence, Machine Learning, and Cloud Computing.<br><br>🔹 Currently learning and building projects in Python, Data Structures & Algorithms, and AWS <br>🔹 Interested in solving real-world problems using data and intelligent systems  <br>🔹 Passionate about continuous learning and improving problem-solving skills  <br><br>📫 Feel free to explore my repositories and connect with me!<br>
+Hi, I'm Anushka Arya 👩‍💻  <br>I'm a Computer Science student with a strong interest in Artificial Intelligence, Machine Learning, and Cloud Computing.<br><br>🔹 Currently learning and building projects in Python, Data Structures & Algorithms, and AWS <br>🔹 Interested in solving real-world problems using data and intelligent systems  <br>🔹 Passionate about continuous learning and improving problem-solving skills  <br><br>📫 Feel free to explore my repositories and connect with me!<br>
 
 
 ## 🌐 Socials:
